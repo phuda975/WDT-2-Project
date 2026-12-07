@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal profile website of Prince Hudda, Computer Engineering student at RK University, Rajkot.">
+  <title>Prince Hudda | Personal Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Prince<span>.Hudda</span></a>
+      <ul id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education &amp; Skills</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="search" id="siteSearchInput" class="search-input" placeholder="Search..." aria-label="Search website">
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙 Dark</button>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="tag">HELLO, I'M</p>
+        <h1>Prince <span>Hudda</span></h1>
+        <h3 class="muted">Computer Engineering Student &amp; Aspiring Software Engineer</h3>
+        <p>I am a Diploma in Computer Engineering student at RK University, Rajkot. I enjoy web development, programming and building things that work. This website is my personal profile.</p>
+        <a href="about.html" class="btn">About Me</a>
+        <a href="contact.html" class="btn outline">Contact Me</a>
+      </div>
+      <div class="avatar photo"><img src="images/profile.jpg" alt="Prince Hudda"></div>
+    </section>
+
+    <section>
+      <h2>What I Do</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">🌐</div>
+          <h3>Web Development</h3>
+          <p class="muted">Building structured, responsive pages using HTML, CSS and JavaScript.</p>
+        </div>
+        <div class="card">
+          <div class="icon">💻</div>
+          <h3>Programming</h3>
+          <p class="muted">Learning and practising Java, OOP concepts and data structures.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🗄️</div>
+          <h3>Databases</h3>
+          <p class="muted">Understanding DBMS concepts, tables, keys and SQL queries.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured Work Slider</h2>
+      <div class="slider" data-slider>
+        <div class="slider-track">
+          <div class="slide active">
+            <img src="images/project1.svg" alt="Portfolio Website Project" data-preview="Portfolio Website — Built with HTML5, CSS3 &amp; JavaScript">
+            <div class="slide-caption"><h3>Portfolio Website</h3><p>Built with HTML5, CSS3 &amp; JavaScript</p></div>
+          </div>
+          <div class="slide">
+            <img src="images/project2.svg" alt="Lumen Salon and Spa Website" data-preview="Lumen Salon &amp; Spa — Services and booking website">
+            <div class="slide-caption"><h3>Lumen Salon &amp; Spa</h3><p>Responsive salon website with booking UI</p></div>
+          </div>
+          <div class="slide">
+            <img src="images/project3.svg" alt="Student Registration Form with QR Code" data-preview="Registration Form &amp; QR — Student registration with QR access">
+            <div class="slide-caption"><h3>Registration Form &amp; QR</h3><p>Student registration form with QR code access</p></div>
+          </div>
+          <div class="slide">
+            <img src="images/gallery1.svg" alt="UI/UX Wireframes and Screen Flows" data-preview="UI/UX Wireframes — Screen flows and responsive design">
+            <div class="slide-caption"><h3>UI/UX Wireframes</h3><p>Design flows for desktop and mobile</p></div>
+          </div>
+        </div>
+        <button type="button" class="slider-btn prev" aria-label="Previous slide">&#10094;</button>
+        <button type="button" class="slider-btn next" aria-label="Next slide">&#10095;</button>
+        <div class="slider-dots" aria-label="Slide pagination"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Quick Links</h2>
+      <div class="grid">
+        <div class="card"><h3><a href="education.html">Education &amp; Skills →</a></h3><p class="muted">My course, subjects and technical skills.</p></div>
+        <div class="card"><h3><a href="gallery.html">Gallery →</a></h3><p class="muted">Snapshots of my work and learning.</p></div>
+        <div class="card"><h3><a href="contact.html">Contact →</a></h3><p class="muted">Get in touch with me.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Prince Hudda</h4>
+        <p class="muted">Diploma in Computer Engineering<br>RK University, Rajkot, Gujarat</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education &amp; Skills</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 Prince Hudda. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

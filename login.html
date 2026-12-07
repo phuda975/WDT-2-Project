@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login to Prince Hudda's website.">
+  <title>Login | Prince Hudda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Prince<span>.Hudda</span></a>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education &amp; Skills</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="search" id="siteSearchInput" class="search-input" placeholder="Search..." aria-label="Search website">
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙 Dark</button>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="form-box">
+      <h1>Welcome Back</h1>
+      <p class="sub">Login to your account</p>
+
+      <form id="loginForm" action="index.html" method="post" novalidate>
+        <label for="lemail">Email</label>
+        <input type="email" id="lemail" name="email" placeholder="Enter your email" required>
+
+        <label for="lpass">Password</label>
+        <input type="password" id="lpass" name="password" placeholder="Enter your password" required>
+
+        <div class="terms-check">
+          <label class="inline"><input type="checkbox" name="remember"> Remember me</label>
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+        <div class="form-msg" aria-live="polite"></div>
+      </form>
+
+      <p class="form-foot">Don't have an account? <a href="register.html">Register here</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Prince Hudda</h4>
+        <p class="muted">Diploma in Computer Engineering<br>RK University, Rajkot, Gujarat</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education &amp; Skills</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 Prince Hudda. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

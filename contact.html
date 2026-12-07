@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Prince Hudda.">
+  <title>Contact | Prince Hudda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Prince<span>.Hudda</span></a>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education &amp; Skills</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="search" id="siteSearchInput" class="search-input" placeholder="Search..." aria-label="Search website">
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙 Dark</button>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Me</h1>
+    <p class="muted">Have a question or want to connect? Send me a message.</p>
+
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <div class="card"><h3>📍 Location</h3><p class="muted">RK University, Rajkot, Gujarat, India</p></div>
+        <div class="card"><h3>✉️ Email</h3><p class="muted">princehuda@gmail.com</p></div>
+        <div class="card"><h3>📞 Phone</h3><p class="muted">7862877563</p></div>
+      </div>
+
+      <div class="contact-form">
+        <form id="contactForm" class="card" action="#" method="post" novalidate>
+          <label for="cname">Your Name</label>
+          <input type="text" id="cname" name="name" placeholder="Enter your name" required>
+
+          <label for="cemail">Your Email</label>
+          <input type="email" id="cemail" name="email" placeholder="Enter your email" required>
+
+          <label for="csubject">Subject</label>
+          <input type="text" id="csubject" name="subject" placeholder="Subject" required>
+
+          <label for="cmsg">Message</label>
+          <textarea id="cmsg" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+          <div class="form-msg" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Prince Hudda</h4>
+        <p class="muted">Diploma in Computer Engineering<br>RK University, Rajkot, Gujarat</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education &amp; Skills</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 Prince Hudda. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

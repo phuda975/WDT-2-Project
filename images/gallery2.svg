@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g2bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d1b4e" />
+      <stop offset="100%" stop-color="#18181b" />
+    </linearGradient>
+  </defs>
+  <rect width="500" height="350" fill="url(#g2bg)" />
+
+  <!-- Tablet / Desktop Presentation -->
+  <g transform="translate(40, 30)">
+    <rect width="280" height="190" rx="8" fill="#ffffff" filter="drop-shadow(0 10px 20px rgba(0,0,0,0.5))" />
+    <rect width="280" height="24" rx="8" fill="#18181b" />
+    <circle cx="12" cy="12" r="3" fill="#ef4444" />
+    <circle cx="22" cy="12" r="3" fill="#f59e0b" />
+    <circle cx="32" cy="12" r="3" fill="#10b981" />
+    <!-- Content preview -->
+    <rect x="15" y="38" width="130" height="40" rx="4" fill="#faf5ff" />
+    <rect x="25" y="48" width="80" height="8" rx="2" fill="#7e22ce" />
+    <rect x="25" y="60" width="60" height="6" rx="2" fill="#c084fc" />
+    <rect x="160" y="38" width="105" height="70" rx="4" fill="#e9d5ff" />
+    <!-- Mini Cards -->
+    <rect x="15" y="90" width="65" height="80" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+    <rect x="88" y="90" width="65" height="80" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+    <rect x="160" y="115" width="105" height="55" rx="4" fill="#fdf4ff" stroke="#fbcfe8" />
+  </g>
+
+  <!-- Overlapping Mobile Phone -->
+  <g transform="translate(290, 80)">
+    <rect width="140" height="230" rx="18" fill="#09090b" stroke="#3f3f46" stroke-width="3" filter="drop-shadow(0 15px 25px rgba(0,0,0,0.6))" />
+    <rect x="10" y="15" width="120" height="200" rx="10" fill="#ffffff" />
+    <!-- Mobile Notch -->
+    <rect x="45" y="18" width="30" height="5" rx="2" fill="#09090b" />
+    <!-- Mobile Salon Layout -->
+    <rect x="15" y="30" width="110" height="45" rx="4" fill="#581c87" />
+    <text x="22" y="55" font-family="serif" font-size="10" font-weight="bold" fill="#fef08a">LUMEN SALON</text>
+    <rect x="20" y="85" width="100" height="35" rx="4" fill="#f5f3ff" />
+    <rect x="20" y="130" width="100" height="35" rx="4" fill="#f5f3ff" />
+    <rect x="20" y="175" width="100" height="25" rx="4" fill="#a855f7" />
+  </g>
+
+  <!-- Overlay title badge -->
+  <rect x="30" y="295" width="220" height="32" rx="6" fill="#18181b" stroke="#a855f7" stroke-width="1.5" />
+  <text x="140" y="316" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Salon Responsive Layouts</text>
+</svg>

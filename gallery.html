@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gallery of Prince Hudda's learning and project work.">
+  <title>Gallery | Prince Hudda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Prince<span>.Hudda</span></a>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education &amp; Skills</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="search" id="siteSearchInput" class="search-input" placeholder="Search..." aria-label="Search website">
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙 Dark</button>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Gallery</h1>
+    <p class="muted">A visual look at my design work, web code and projects. Click any image to preview it larger.</p>
+
+    <section>
+      <h2>Featured Highlights Slider</h2>
+      <div class="slider" data-slider>
+        <div class="slider-track">
+          <div class="slide active">
+            <img src="images/project1.svg" alt="Portfolio Website Project" data-preview="Portfolio Website — A personal portfolio built with HTML5 and CSS3">
+            <div class="slide-caption"><h3>Portfolio Website</h3><p>A personal portfolio built with HTML5 and CSS3.</p></div>
+          </div>
+          <div class="slide">
+            <img src="images/project2.svg" alt="Lumen Salon and Spa Website" data-preview="Lumen Salon &amp; Spa — A salon website with services and a booking button">
+            <div class="slide-caption"><h3>Lumen Salon &amp; Spa</h3><p>A salon website with services and a booking button.</p></div>
+          </div>
+          <div class="slide">
+            <img src="images/project3.svg" alt="Student Registration Form with QR Code" data-preview="Registration Form &amp; QR — A student registration form with QR code access">
+            <div class="slide-caption"><h3>Registration Form &amp; QR</h3><p>A student registration form with QR code access.</p></div>
+          </div>
+          <div class="slide">
+            <img src="images/gallery3.svg" alt="HTML, CSS and Web Code" data-preview="HTML, CSS and Web Code — Clean semantic frontend development">
+            <div class="slide-caption"><h3>HTML, CSS &amp; Web Code</h3><p>Clean semantic frontend development.</p></div>
+          </div>
+        </div>
+        <button type="button" class="slider-btn prev" aria-label="Previous slide">&#10094;</button>
+        <button type="button" class="slider-btn next" aria-label="Next slide">&#10095;</button>
+        <div class="slider-dots" aria-label="Slide pagination"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="gallery-title">Design &amp; Learning</h2>
+      <div class="gallery">
+        <div class="shot">
+          <div class="shot-wrap"><img src="images/gallery1.svg" alt="UI/UX wireframes and flows"></div>
+          <p>UI/UX wireframes and screen flows</p>
+        </div>
+        <div class="shot">
+          <div class="shot-wrap"><img src="images/gallery2.svg" alt="Salon responsive layouts"></div>
+          <p>Responsive layouts for desktop and mobile</p>
+        </div>
+        <div class="shot">
+          <div class="shot-wrap"><img src="images/gallery3.svg" alt="HTML, CSS and web code"></div>
+          <p>HTML, CSS and web code</p>
+        </div>
+        <div class="shot">
+          <div class="shot-wrap"><img src="images/gallery4.svg" alt="Color and typography system"></div>
+          <p>Colour and typography system</p>
+        </div>
+        <div class="shot">
+          <div class="shot-wrap"><img src="images/gallery5.svg" alt="Form analytics and QR tracking"></div>
+          <p>Form analytics and QR tracking</p>
+        </div>
+        <div class="shot">
+          <div class="shot-wrap"><img src="images/gallery6.svg" alt="Engineering presentation"></div>
+          <p>Engineering seminar presentation</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="gallery">
+        <div class="shot">
+          <div class="shot-wrap"><img src="images/project1.svg" alt="Portfolio website project"></div>
+          <h3>Portfolio Website</h3>
+          <p>A personal portfolio built with HTML5 and CSS3.</p>
+        </div>
+        <div class="shot">
+          <div class="shot-wrap"><img src="images/project2.svg" alt="Lumen Salon and Spa website"></div>
+          <h3>Lumen Salon &amp; Spa</h3>
+          <p>A salon website with services and a booking button.</p>
+        </div>
+        <div class="shot">
+          <div class="shot-wrap"><img src="images/project3.svg" alt="Student registration form with QR code"></div>
+          <h3>Registration Form &amp; QR</h3>
+          <p>A student registration form with QR code access.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Prince Hudda</h4>
+        <p class="muted">Diploma in Computer Engineering<br>RK University, Rajkot, Gujarat</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education &amp; Skills</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 Prince Hudda. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

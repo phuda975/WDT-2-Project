@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create an account on Prince Hudda's website.">
+  <title>Register | Prince Hudda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Prince<span>.Hudda</span></a>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education &amp; Skills</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" class="active">Register</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="search" id="siteSearchInput" class="search-input" placeholder="Search..." aria-label="Search website">
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙 Dark</button>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="form-box wide">
+      <h1>Create Account</h1>
+      <p class="sub">Register to get started</p>
+
+      <form id="registerForm" action="login.html" method="post" novalidate>
+        <div class="row">
+          <div>
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="firstname" placeholder="First name" required>
+          </div>
+          <div>
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lastname" placeholder="Last name" required>
+          </div>
+        </div>
+
+        <label for="remail">Email</label>
+        <input type="email" id="remail" name="email" placeholder="Enter your email" required>
+
+        <div class="row">
+          <div>
+            <label for="rphone">Phone Number</label>
+            <input type="tel" id="rphone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+          </div>
+          <div>
+            <label for="rdob">Date of Birth</label>
+            <input type="date" id="rdob" name="dob" required>
+          </div>
+        </div>
+
+        <label>Gender</label>
+        <div class="radio-group">
+          <label class="inline"><input type="radio" name="gender" value="male" required> Male</label>
+          <label class="inline"><input type="radio" name="gender" value="female"> Female</label>
+          <label class="inline"><input type="radio" name="gender" value="other"> Other</label>
+        </div>
+
+        <label for="rcourse">Course</label>
+        <select id="rcourse" name="course" required>
+          <option value="">-- Select course --</option>
+          <option value="Diploma in Computer Engineering">Diploma in Computer Engineering</option>
+          <option value="Diploma in Information Technology">Diploma in Information Technology</option>
+          <option value="B.Tech">B.Tech</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <div class="row">
+          <div>
+            <label for="rpass">Password</label>
+            <input type="password" id="rpass" name="password" placeholder="Min 6 chars (letters &amp; numbers)" minlength="6" required>
+          </div>
+          <div>
+            <label for="rcpass">Confirm Password</label>
+            <input type="password" id="rcpass" name="confirm" placeholder="Re-enter password" minlength="6" required>
+          </div>
+        </div>
+
+        <div class="terms-check">
+          <label class="inline"><input type="checkbox" name="terms" required> I agree to the terms and conditions</label>
+        </div>
+
+        <button type="submit" class="btn">Register</button>
+        <div class="form-msg" aria-live="polite"></div>
+      </form>
+
+      <p class="form-foot">Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Prince Hudda</h4>
+        <p class="muted">Diploma in Computer Engineering<br>RK University, Rajkot, Gujarat</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education &amp; Skills</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 Prince Hudda. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
